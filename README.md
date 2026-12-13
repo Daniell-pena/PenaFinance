@@ -1,8 +1,23 @@
-# React + Vite
+# PenaFinance
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website for a tax, accounting and credit repair service, in English and Spanish.
 
-Currently, two official plugins are available:
+**Live:** https://pena-finance.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Home page](docs/home.png)
+
+## What is inside
+
+- React 18 and Vite
+- English and Spanish with i18next, switched from the menu
+- Home, services, about and contact sections, plus privacy and terms pages
+- Responsive layout
+
+## Run it locally
+
+```sh
+npm ci
+npm run dev
+```
+
+`npm run build` writes the production site to `dist/`.
